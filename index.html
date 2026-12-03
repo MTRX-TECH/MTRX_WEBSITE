@@ -3,254 +3,253 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DRAEVOR | Born To Make Impact</title>
-    
-    <!-- Fonts -->
+    <title>MTRX TECH | Engineering The Future</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- Custom Cursor -->
-    <div class="cursor-dot" data-cursor-dot></div>
-    <div class="cursor-outline" data-cursor-outline></div>
-
-    <!-- Preloader -->
-    <div class="preloader">
-        <div class="loader-content">
-            <h1 class="loader-logo">DRAEVOR</h1>
-            <div class="progress-container">
-                <div class="progress-bar"></div>
-            </div>
-            <p class="loader-text">INITIALIZING SYSTEM</p>
-        </div>
-    </div>
-
-    <!-- 3D Background -->
     <canvas id="webgl-canvas"></canvas>
 
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="logo">DRAEVOR</div>
-        <ul class="nav-links">
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#timeline" class="nav-link">Rise</a></li>
-            <li><a href="#domains" class="nav-link">Domains</a></li>
-            <li><a href="#projects" class="nav-link">Works</a></li>
-        </ul>
-        <a href="#contact" class="cta-btn">Initiate</a>
+        <div class="container nav-inner">
+            <a href="#home" class="nav-brand">
+                <img src="assets/mtrx-logo.jpg" alt="MTRX TECH Logo" class="nav-logo">
+                <span class="brand-text">MTRX TECH</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#labs">MTRX LABS</a></li>
+            </ul>
+            <a href="#contact" class="btn-primary">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <div class="hero-content">
-            <div class="hero-label">System ACTIVE</div>
-            <h1 class="hero-title">
-                <span class="line">BORN TO</span>
-                <span class="line gold-text">MAKE IMPACT</span>
-            </h1>
-            <div class="hero-label">SYSTEM IS READY FOR IMAPACT</div>
-            <div class="typewriter-container">
-                <span class="typewriter"></span><span class="cursor-blink">_</span>
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="eyebrow"><i class="fa-solid fa-microchip"></i> A Division of Marapathran Groups</div>
+                <h1>Engineering Technology.<br><span class="gold-gradient">Building Independent Ecosystems.</span></h1>
+                <p class="hero-sub">MTRX TECH is an independent technology and product engineering company building software, AI systems, web platforms, and proprietary digital products designed for reliability and autonomy.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn-primary">Explore Products <i class="fa-solid fa-cubes"></i></a>
+                    <a href="#services" class="btn-outline">Our Services</a>
+                </div>
+                <div class="hero-metrics">
+                    <div>
+                        <div class="metric-val">B2B • B2C • SaaS</div>
+                        <div class="metric-lbl">Business Model</div>
+                    </div>
+                    <div>
+                        <div class="metric-val">MTRX LABS</div>
+                        <div class="metric-lbl">Innovation &amp; Research</div>
+                    </div>
+                    <div>
+                        <div class="metric-val">India</div>
+                        <div class="metric-lbl">Global Engineering Base</div>
+                    </div>
+                </div>
             </div>
-            <div class="hero-cta-group">
-                <a href="#projects" class="magnetic-btn">
-                    <span>View Protocols</span>
-                    <div class="btn-glow"></div>
-                </a>
+            <div class="hero-emblem-card">
+                <img src="assets/mtrx-logo.jpg" alt="MTRX TECH Emblem">
+                <h3>MTRX TECH</h3>
+                <p>ENGINEERING THE FUTURE</p>
+                <div class="tech-pills" style="justify-content: center;">
+                    <span class="pill">Software</span>
+                    <span class="pill">AI Systems</span>
+                    <span class="pill">Platforms</span>
+                </div>
             </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <span>SCROLL TO EXPLORE</span>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section-padding">
+    <!-- About & Dual Pillars -->
+    <section id="about" class="section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">The FOUNDER</h2>
-                <div class="separator"></div>
+                <span class="section-tag">01 / Company Overview</span>
+                <h2 class="section-title">More Than an Agency. An Engineering Ecosystem.</h2>
+                <p class="section-desc">Operating under Marapathran Groups, MTRX TECH bridges client-focused digital engineering with long-term proprietary product research.</p>
             </div>
-            <div class="about-grid">
-                <div class="glass-panel about-text reveal-left">
-                    <h3>Building The Future</h3>
-                    <p>I am a technology-driven innovator passionate about transforming ideas into meaningful digital solutions.</p>
-                    <p>I focus on building impactful products by combining creativity, technical skills, and strategic thinking.</p>
-                    <p></p>
+            <div class="grid-2" style="margin-bottom: 24px;">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3>Technology Solutions</h3>
+                    <p>Engineering custom software, business websites, web applications, AI solutions, and scalable digital systems tailored for modern organizations.</p>
                 </div>
-                <div class="stats-container reveal-right">
-                    <div class="stat-card glass-panel">
-                        <h4 class="counter" data-target="1">0</h4>
-                        <span>Years Experience</span>
-                    </div>
-                    <div class="stat-card glass-panel">
-                        <h4 class="counter" data-target="3">0</h4>
-                        <span>Projects Deployed</span>
-                    </div>
-                    <div class="stat-card glass-panel">
-                        <h4 class="counter" data-target="2">0</h4>
-                        <span>Client Satisfaction</span>
-                    </div>
-                    <div class="stat-card glass-panel">
-                        <h4 class="counter" data-target="2">0</h4>
-                        <span>Ongoing Projects</span>
-                    </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h3>Technology Innovation</h3>
+                    <p>Researching, designing, and building MTRX-owned software products, platforms, and independent technology foundations.</p>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Timeline Section -->
-    <section id="timeline" class="section-padding">
-        <div class="container">
-            <div class="section-header center">
-                <h2 class="section-title">The Rise</h2>
-                <div class="separator"></div>
-            </div>
-            
-            <div class="timeline">
-                <div class="timeline-item left reveal-up">
-                    <div class="timeline-content glass-panel">
-                        <span class="date">2025</span>
-                        <h3>CSE STUDENT</h3>
-                        <p>When The First Pillar Of Draevor Begin Its Thinking</p>
-                    </div>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Our Vision</h3>
+                    <p>To become a globally recognized technology company by engineering innovative, high-performance, and accessible technologies that shape the digital future.</p>
                 </div>
-                <div class="timeline-item right reveal-up">
-                    <div class="timeline-content glass-panel">
-                        <span class="date">2026</span>
-                        <h3>Founder Of DRAEVOR</h3>
-                        <p>Four Pillars Of DRAEVOR Joined Together For The Future Depends On DRAEVOR</p>
-                    </div>
+                <div class="card">
+                    <h3>Our Mission</h3>
+                    <p>Develop reliable software products, advance intelligent automation, and establish a connected ecosystem of MTRX-owned platforms.</p>
                 </div>
-                <div class="timeline-item left reveal-up">
-                    <div class="timeline-content glass-panel">
-                        <span class="date">FUTURE</span>
-                        <h3>IMMORTAL EMPIRE</h3>
-                        <p>The Future World Depends On DRAEVOR</p>
-                    </div>
+                <div class="card">
+                    <h3>Core Principles</h3>
+                    <p>Innovation First • Security &amp; Reliability • Performance &amp; Efficiency • Technology Independence • User-Centered Engineering.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Skills / Domains -->
-    <section id="domains" class="section-padding">
+    <!-- Services & Process -->
+    <section id="services" class="section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Core Domains</h2>
-                <div class="separator"></div>
+                <span class="section-tag">02 / Services &amp; Capabilities</span>
+                <h2 class="section-title">Engineering &amp; Development</h2>
             </div>
-            <div class="skills-grid">
-                <div class="skill-card glass-panel reveal-up">
-                    <i class="fa-solid fa-code"></i>
-                    <h3>WEB DEVELOPMENT</h3>
-                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 95%"></div></div>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Business websites, portfolio platforms, e-commerce systems, web applications, backend &amp; API engineering, and ongoing maintenance.</p>
                 </div>
-                <div class="skill-card glass-panel reveal-up">
-                    <i class="fa-solid fa-code"></i>
-                    <h3>Frontend Arch</h3>
-                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 98%"></div></div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Technology Stack</h3>
+                    <p>Full-spectrum systems and web engineering built for speed, security, and maintainability.</p>
+                    <div class="tech-pills">
+                        <span class="pill">C</span>
+                        <span class="pill">C++</span>
+                        <span class="pill">Python</span>
+                        <span class="pill">JavaScript</span>
+                        <span class="pill">HTML/CSS</span>
+                        <span class="pill">APIs</span>
+                    </div>
                 </div>
-                <div class="skill-card glass-panel reveal-up">
-                    <i class="fa-solid fa-wand-magic-sparkles"></i>
-                    <h3>UI/UX Design</h3>
-                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 90%"></div></div>
-                </div>
-                <div class="skill-card glass-panel reveal-up">
-                    <i class="fa-solid fa-server"></i>
-                    <h3>AI TOOLS DEVELOPMENT</h3>
-                    <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 92%"></div></div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                    <h3>Development Process</h3>
+                    <p>1. Research &amp; Analysis → 2. Architecture → 3. Design &amp; Build → 4. Testing &amp; QA → 5. Deployment → 6. Continuous Improvement.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section-padding">
+    <!-- Products -->
+    <section id="products" class="section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Selected Works</h2>
-                <div class="separator"></div>
+                <span class="section-tag">03 / Our Products</span>
+                <h2 class="section-title">The MTRX Product Ecosystem</h2>
             </div>
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card glass-panel reveal-up">
-                    <div class="project-image">
-                        <div class="overlay"></div>
-                        <div class="project-number">01</div>
-                    </div>
-                    <div class="project-info">
-                        <h3>DRAEVOR Portfolio</h3>
-                        <p>Where You are</p>
-                        <a href="#" class="link-arrow">View Case <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
+            <div class="grid-4">
+                <div class="card">
+                    <span class="badge">In Development</span>
+                    <h3>MTRX Office Suite</h3>
+                    <p>Unified productivity ecosystem featuring MTRX Office Text Editor, MTRX Office Grid, and MTRX Office Vision.</p>
                 </div>
-                <!-- Project 2 -->
-                <div class="project-card glass-panel reveal-up">
-                    <div class="project-image">
-                        <div class="overlay"></div>
-                        <div class="project-number">02</div>
-                    </div>
-                    <div class="project-info">
-                        <h3>WEBSITE</h3>
-                        <p>Ongoing</p>
-                        <a href="#" class="link-arrow">View Case <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
+                <div class="card">
+                    <span class="badge">Version 1.0.4</span>
+                    <h3>MTRX Store</h3>
+                    <p>Official digital distribution platform for discovering and accessing MTRX products, applications, and services.</p>
                 </div>
-                <!-- Project 3 -->
-                <div class="project-card glass-panel reveal-up">
-                    <div class="project-image">
-                        <div class="overlay"></div>
-                        <div class="project-number">03</div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Project 3</h3>
-                        <p>Upcoming Projects</p>
-                        <a href="#" class="link-arrow">View Case <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
+                <div class="card">
+                    <span class="badge">In Development</span>
+                    <h3>MTRX Browser</h3>
+                    <p>Independent browser engineering project focused on proprietary browser technologies and reduced engine dependence.</p>
+                </div>
+                <div class="card">
+                    <span class="badge">In Development</span>
+                    <h3>MTRX OS Polaris 2.0</h3>
+                    <p>Independent operating system project focused on native system architecture and an MTRX-owned computing ecosystem.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section-padding">
+    <!-- Featured Projects -->
+    <section id="projects" class="section">
         <div class="container">
-            <div class="contact-wrapper glass-panel">
-                <div class="contact-content">
-                    <h2 class="section-title">Establish Connection</h2>
-                    <p>Ready to elevate your digital presence? Let's build something legendary.</p>
-                    <a href="mailto:draevor.official@gmail.com" class="email-link">draevor.official@gmail.com</a>
-                    
-                    <div class="social-links">
-                        <a href="https://github.com/DRAEVOR" class="social-icon"><i class="fa-brands fa-github"></i></a>
-                        <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="https://instagram.com/draevor.official" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <div class="section-header">
+                <span class="section-tag">04 / Featured Engineering</span>
+                <h2 class="section-title">Active R&amp;D Initiatives</h2>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <span class="badge">Active Engineering</span>
+                    <h3>MTRX Independent Technology Ecosystem</h3>
+                    <p>Development of independent software foundations and reusable platform technologies across the MTRX product line.</p>
+                </div>
+                <div class="card">
+                    <span class="badge">Development in Process</span>
+                    <h3>MTRX Browser</h3>
+                    <p>Independent browser engine and application development focused on performance and architectural autonomy.</p>
+                </div>
+                <div class="card">
+                    <span class="badge">Concept-Based Idea</span>
+                    <h3>MTRX OS Polaris 2.0</h3>
+                    <p>Long-term operating system engineering exploring native desktop architecture and system-level innovation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MTRX LABS -->
+    <section id="labs" class="section">
+        <div class="container">
+            <div class="labs-banner">
+                <div>
+                    <span class="section-tag">05 / Innovation &amp; Research</span>
+                    <h2 class="section-title">MTRX LABS</h2>
+                    <p class="section-desc">MTRX LABS is the dedicated innovation and technical education sub-brand of MTRX TECH, producing animated engineering content while MTRX TECH leads official product launches.</p>
+                </div>
+                <ul class="list-clean">
+                    <li><i class="fa-solid fa-check"></i> Animated coding explanations &amp; software concepts</li>
+                    <li><i class="fa-solid fa-check"></i> Operating system &amp; browser architecture deep-dives</li>
+                    <li><i class="fa-solid fa-check"></i> AI, emerging technologies &amp; technical demos</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-box">
+                <div>
+                    <span class="section-tag">06 / Contact Us</span>
+                    <h2 class="section-title">Build With MTRX TECH</h2>
+                    <p class="section-desc">Division of Marapathran Groups • Location: India</p>
+                    <p style="margin-top: 16px; color: var(--gold); font-family: var(--font-mono);">contact@mtrxtech.com</p>
+                    <div class="social-row">
+                        <a href="https://github.com/MTRX-TECH" target="_blank" class="social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://instagram.com/mtrx_tech" target="_blank" class="social-btn" title="@mtrx_tech"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://instagram.com/mtrx.labs" target="_blank" class="social-btn" title="@mtrx.labs"><i class="fa-solid fa-flask"></i></a>
                     </div>
                 </div>
+                <form id="mtrx-contact-form" class="contact-form">
+                    <input type="text" placeholder="Your Name / Organization" required>
+                    <input type="email" placeholder="Business Email" required>
+                    <textarea rows="4" placeholder="Tell us about your project or inquiry..." required></textarea>
+                    <button type="submit" class="btn-primary" style="justify-content: center;">Send Inquiry <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
             </div>
         </div>
     </section>
 
     <footer>
-        <div class="footer-content">
-            <p>&copy; 2024 DRAEVOR. All Systems Operational.</p>
+        <div class="container">
+            <p>&copy; 2026 MTRX TECH — A Division of Marapathran Groups. Engineering The Future.</p>
         </div>
     </footer>
 
-    <!-- Scripts -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
